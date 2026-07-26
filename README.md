@@ -1,5 +1,7 @@
 # Experimentation Analysis Platform
 
+**Live Interactive Dashboard:** [experimentation-analysis-9cqeehzj7vcjxqpkace8fk.streamlit.app](https://experimentation-analysis-9cqeehzj7vcjxqpkace8fk.streamlit.app/)
+
 A production-grade A/B testing readout engine that standardizes how experiment results are interpreted, preventing common statistical mistakes that cost companies real revenue. Built around three techniques used internally at companies like Netflix, Airbnb, and Microsoft: **Sample Ratio Mismatch detection**, **CUPED variance reduction**, and **Sequential testing boundaries**.
 
 ---
