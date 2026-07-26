@@ -61,11 +61,9 @@ DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "expe
 @st.cache_resource
 def get_db_connection():
     if not os.path.exists(DB_PATH):
-        st.error(
-            f"Database not found at `{DB_PATH}`. "
-            "Run `python src/data_gen.py` first to generate the experiment data."
-        )
-        return None
+        with st.spinner("Initializing simulated e-commerce dataset (50k users, 221k records)... This runs once on cloud startup."):
+            from src.data_gen import generate_synthetic_experiments
+            generate_synthetic_experiments()
     return duckdb.connect(DB_PATH, read_only=True)
 
 
